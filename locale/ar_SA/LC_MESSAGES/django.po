@@ -1,0 +1,2016 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-23 20:29+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: .\apps\authentication\admin.py:37
+msgid "Personal info"
+msgstr "معلومات شخصية"
+
+#: .\apps\authentication\admin.py:41
+msgid "Permissions"
+msgstr "أذونات"
+
+#: .\apps\authentication\admin.py:53
+msgid "Important dates"
+msgstr "تواريخ هامة"
+
+#: .\apps\authentication\forms.py:13 .\apps\authentication\forms.py:54
+msgid "Password"
+msgstr "كلمة المرور"
+
+#: .\apps\authentication\forms.py:15
+msgid "Password confirmation"
+msgstr "تأكيد كلمة المرور"
+
+#: .\apps\authentication\forms.py:35
+msgid "Passwords don't match"
+msgstr "كلمتان المرور غير متطابقتان"
+
+#: .\apps\authentication\forms.py:56
+msgid ""
+"Passwords are not stored in plain text, so there is no way to see this "
+"user's password, but you can change it using <a href=\"../password/\">this "
+"form</a>."
+msgstr ""
+"كلمة المرور غير مخزنة في نص واضح، لذا لا يوجد طريقة لرؤية كلمة المرور لهذا "
+"المستخدم، ولكن يمكنك تغييرها باستخدام <a href=\"../password/\"> هذا النموذج</"
+"a>."
+
+#: .\apps\authentication\models.py:88 .\apps\clients\models.py:182
+#: .\apps\contracts\models.py:190
+msgid "email address"
+msgstr "البريد الالكتروني"
+
+#: .\apps\authentication\models.py:90
+msgid "An user with this email already exists."
+msgstr "يوجد مستخدم بالبريد الإلكتروني هذا بالفعل."
+
+#: .\apps\authentication\models.py:92
+msgid "full name"
+msgstr "الاسم الكامل"
+
+#: .\apps\authentication\models.py:94 .\apps\clients\models.py:93
+#: .\apps\purchasing\models.py:10
+msgid "phone number"
+msgstr "رقم الهاتف"
+
+#: .\apps\authentication\models.py:97
+msgid "An user with this phone number already exists."
+msgstr "يوجد مستخدم برقم الهاتف هذا بالفعل."
+
+#: .\apps\authentication\models.py:99
+msgid "role"
+msgstr "الدور"
+
+#: .\apps\authentication\models.py:105 .\apps\authentication\models.py:234
+#: .\apps\clients\filters.py:13 .\apps\quotes\filters.py:11
+#: .\apps\teams\models.py:51
+msgid "branch"
+msgstr "الفرع"
+
+#: .\apps\authentication\models.py:107
+msgid "country"
+msgstr "البلد"
+
+#: .\apps\authentication\models.py:226 .\apps\inventory\models.py:19
+#: .\apps\inventory\models.py:83 .\apps\inventory\models.py:106
+#: .\apps\inventory\models.py:203 .\apps\inventory\models.py:226
+#: .\apps\purchasing\models.py:8 .\apps\teams\models.py:42
+msgid "name"
+msgstr "الاسم"
+
+#: .\apps\authentication\models.py:229
+msgid "A branch with this name already exists."
+msgstr "يوجد فرع بهذا الاسم بالفعل."
+
+#: .\apps\authentication\models.py:235
+msgid "branches"
+msgstr "الأفرع"
+
+#: .\apps\authentication\models.py:264
+msgid "user"
+msgstr "المستخدم"
+
+#: .\apps\authentication\models.py:266 .\apps\inventory\models.py:108
+msgid "code"
+msgstr "رمز"
+
+#: .\apps\authentication\models.py:269
+msgid "A code with this code already exists."
+msgstr "هذا الرمز موجود مسبقاً."
+
+#: .\apps\authentication\models.py:271
+msgid "expires at"
+msgstr "تاريخ الانتهاء"
+
+#: .\apps\authentication\models.py:272
+msgid "is used"
+msgstr "تم استخدامه"
+
+#: .\apps\authentication\models.py:296
+msgid "reset code"
+msgstr "رمز إعادة التعيين"
+
+#: .\apps\authentication\models.py:297
+msgid "reset codes"
+msgstr "رموز إعادة التعيين"
+
+#: .\apps\authentication\serializers.py:113
+msgid "User with this email does not exist."
+msgstr "مستخدم بهذا البريد الإلكتروني غير موجود."
+
+#: .\apps\authentication\serializers.py:132
+msgid "Reset code is either invalid or expired."
+msgstr "رمز إعادة التعيين غير صحيح أو انتهت صلاحيته."
+
+#: .\apps\authentication\serializers.py:168
+msgid "Current password is incorrect."
+msgstr "كلمة المرور الحالية غير صحيحة."
+
+#: .\apps\authentication\serializers.py:185
+msgid "Invalid reset link."
+msgstr "رابط إعادة التعيين غير صحيح."
+
+#: .\apps\authentication\serializers.py:191
+msgid "Invalid user ID."
+msgstr "رقم المستخدم غير صحيح."
+
+#: .\apps\authentication\serializers.py:194
+msgid "Invalid reset token."
+msgstr "رمز إعادة التعيين غير صحيح."
+
+#: .\apps\authentication\views.py:80
+msgid "Password changed successfully."
+msgstr "تم تغيير كلمة المرور بنجاح."
+
+#: .\apps\authentication\views.py:92
+msgid "Reset code sent successfully."
+msgstr "تم إرسال رمز إعادة التعيين بنجاح."
+
+#: .\apps\authentication\views.py:117
+msgid "Password reset successfully."
+msgstr "تم إعادة تعيين كلمة المرور بنجاح."
+
+#: .\apps\authentication\views.py:148
+#, fuzzy
+#| msgid "Password reset successfully."
+msgid "Password reset successfully by admin."
+msgstr "تم إعادة تعيين كلمة المرور بنجاح."
+
+#: .\apps\clients\models.py:16
+msgid "Former Client"
+msgstr "عميل سابق"
+
+#: .\apps\clients\models.py:17
+msgid "Referral"
+msgstr "مُرشح"
+
+#: .\apps\clients\models.py:18
+msgid "Social Media"
+msgstr "وسائل التواصل الاجتماعي"
+
+#: .\apps\clients\models.py:19
+msgid "Website"
+msgstr "موقع"
+
+#: .\apps\clients\models.py:20
+msgid "New Client"
+msgstr "عميل جديد"
+
+#: .\apps\clients\models.py:21
+msgid "Other"
+msgstr "غير ذلك"
+
+#: .\apps\clients\models.py:25
+msgid "Broker"
+msgstr "وسيط"
+
+#: .\apps\clients\models.py:26
+msgid "Company"
+msgstr "شركة"
+
+#: .\apps\clients\models.py:27
+msgid "Individual"
+msgstr "مالك"
+
+#: .\apps\clients\models.py:90
+msgid "full name ar"
+msgstr "الاسم الكامل بالعربية"
+
+#: .\apps\clients\models.py:91
+msgid "full name en"
+msgstr "الاسم الكامل بالإنكليزية"
+
+#: .\apps\clients\models.py:96
+msgid "A client with this phone number already exists."
+msgstr "يوجد عميل برقم الهاتف هذا بالفعل."
+
+#: .\apps\clients\models.py:98
+msgid "city ar"
+msgstr "المدينة"
+
+#: .\apps\clients\models.py:99
+msgid "address ar"
+msgstr "العنوان بالعربي"
+
+#: .\apps\clients\models.py:100
+msgid "address en"
+msgstr "العنوان بالإنكليزية"
+
+#: .\apps\clients\models.py:101
+msgid "source"
+msgstr "المصدر"
+
+#: .\apps\clients\models.py:102
+msgid "type"
+msgstr "النوع"
+
+#: .\apps\clients\models.py:103
+msgid "date joined"
+msgstr "تاريخ الانضمام"
+
+#: .\apps\clients\models.py:109 .\apps\teams\models.py:91
+msgid "sales rep"
+msgstr "مندوب مبيعات"
+
+#: .\apps\clients\models.py:111 .\apps\contracts\models.py:429
+#: .\apps\contracts\models.py:493 .\apps\elevators\models.py:14
+#: .\apps\inventory\models.py:382 .\apps\payments\models.py:208
+msgid "note"
+msgstr "ملاحظة"
+
+#: .\apps\clients\models.py:112 .\apps\contracts\models.py:144
+msgid "location"
+msgstr "موقع"
+
+#: .\apps\clients\models.py:118 .\apps\clients\models.py:142
+#: .\apps\clients\models.py:188 .\apps\contracts\models.py:154
+#: .\apps\contracts\models.py:454 .\apps\payments\models.py:227
+#: .\apps\quotes\models.py:120
+msgid "client"
+msgstr "عميل"
+
+#: .\apps\clients\models.py:119
+msgid "clients"
+msgstr "عملاء"
+
+#: .\apps\clients\models.py:124
+#, fuzzy
+#| msgid "A unit with this name already exists."
+msgid "A client with this info already exists."
+msgstr "يوجد وحدة بهذا الاسم بالفعل."
+
+#: .\apps\clients\models.py:144 .\apps\contracts\models.py:518
+#: .\apps\contracts\models.py:633 .\apps\contracts\models.py:719
+msgid "action"
+msgstr "نشاط"
+
+#: .\apps\clients\models.py:145 .\apps\clients\models.py:183
+#: .\apps\contracts\models.py:191 .\apps\contracts\models.py:519
+#: .\apps\contracts\models.py:634 .\apps\contracts\models.py:720
+#: .\apps\inventory\models.py:116 .\apps\payments\models.py:69
+msgid "description"
+msgstr "وصف"
+
+#: .\apps\clients\models.py:149
+msgid "client activity"
+msgstr "نشاط العميل"
+
+#: .\apps\clients\models.py:150
+msgid "client activities"
+msgstr "أنشطة العميل"
+
+#: .\apps\clients\models.py:162
+msgid "activity"
+msgstr "نشاط"
+
+#: .\apps\clients\models.py:173
+msgid "attachment"
+msgstr "مرفق"
+
+#: .\apps\clients\models.py:174
+msgid "attachments"
+msgstr "مرفقات"
+
+#: .\apps\clients\models.py:181 .\apps\contracts\models.py:189
+#: .\apps\contracts\models.py:494
+msgid "date"
+msgstr "التاريخ"
+
+#: .\apps\clients\models.py:193 .\apps\contracts\models.py:201
+msgid "reminder"
+msgstr "تذكير"
+
+#: .\apps\clients\models.py:194 .\apps\contracts\models.py:202
+msgid "reminders"
+msgstr "تذكيرات"
+
+#: .\apps\clients\serializers.py:82
+msgid "Date cannot be in the past."
+msgstr "تاريخ الانضمام لا يمكن أن يكون في الماضي."
+
+#: .\apps\clients\serializers.py:111
+msgid "Only a sales representative is allowed to deal with the client."
+msgstr "مسموح فقط بتعيين مندوب المبيعات ليتعامل مع العميل."
+
+#: .\apps\clients\serializers.py:134
+msgid "You can only assign sales representatives from your team."
+msgstr ""
+
+#: .\apps\clients\serializers.py:144
+#, fuzzy
+#| msgid "You can't change contract status to a previous status."
+msgid "You cannot change the sales representative."
+msgstr "لا يمكن تغيير حالة العقد إلى حالة سابقة."
+
+#: .\apps\clients\serializers.py:151
+msgid "Date joined cannot be in the future."
+msgstr "تاريخ الانضمام لا يمكن أن يكون في المستقبل."
+
+#: .\apps\contracts\models.py:15 .\apps\contracts\models.py:210
+msgid "Pending"
+msgstr "قيد المراجعة"
+
+#: .\apps\contracts\models.py:16 .\apps\contracts\models.py:211
+msgid "Stage one"
+msgstr "المرحلة الأولى"
+
+#: .\apps\contracts\models.py:17 .\apps\contracts\models.py:212
+msgid "ما قبل المرحلة الثانية"
+msgstr ""
+
+#: .\apps\contracts\models.py:18 .\apps\contracts\models.py:213
+msgid "Stage two"
+msgstr "المرحلة الثانية"
+
+#: .\apps\contracts\models.py:19 .\apps\contracts\models.py:214
+msgid "ما قبل المرحلة الثالثة"
+msgstr ""
+
+#: .\apps\contracts\models.py:20 .\apps\contracts\models.py:215
+msgid "Stage three"
+msgstr "المرحلة الثالثة"
+
+#: .\apps\contracts\models.py:21 .\apps\contracts\models.py:216
+msgid "Pre-Maintenance"
+msgstr "قبل - الصيانة"
+
+#: .\apps\contracts\models.py:22 .\apps\contracts\models.py:217
+#: .\apps\core\constants.py:10
+msgid "Maintenance"
+msgstr "صيانة"
+
+#: .\apps\contracts\models.py:23 .\apps\contracts\models.py:218
+msgid "مرحلة خالصة"
+msgstr ""
+
+#: .\apps\contracts\models.py:68
+msgid "contract number"
+msgstr "رقم العقد"
+
+#: .\apps\contracts\models.py:71
+msgid "contract value"
+msgstr "قيمة العقد"
+
+#: .\apps\contracts\models.py:73
+msgid "elevators quantity"
+msgstr "عدد المصاعد"
+
+#: .\apps\contracts\models.py:74 .\apps\quotes\models.py:56
+msgid "creating date"
+msgstr "تاريخ الإنشاء"
+
+#: .\apps\contracts\models.py:75
+msgid "elevator ownership"
+msgstr "ملكية المصعد"
+
+#: .\apps\contracts\models.py:76
+msgid "contract termination"
+msgstr "فسخ العقد"
+
+#: .\apps\contracts\models.py:77
+msgid "late payment"
+msgstr "تأخر السداد"
+
+#: .\apps\contracts\models.py:79
+msgid "status"
+msgstr "الحالة"
+
+#: .\apps\contracts\models.py:84
+msgid "contract subject"
+msgstr "موضوع العقد"
+
+#: .\apps\contracts\models.py:85
+#, fuzzy
+#| msgid "contracts notes"
+msgid "contract terms"
+msgstr "ملاحظات العقود"
+
+#: .\apps\contracts\models.py:86
+msgid "first party"
+msgstr "الطرف الأول"
+
+#: .\apps\contracts\models.py:87
+msgid "second party"
+msgstr "الطرف الثاني"
+
+#: .\apps\contracts\models.py:88 .\apps\quotes\models.py:156
+msgid "payment strategy"
+msgstr "طريقة الدفع"
+
+#: .\apps\contracts\models.py:89
+msgid "bank accounts"
+msgstr "الحسابات البنكية"
+
+#: .\apps\contracts\models.py:90
+msgid "install comm schedule"
+msgstr "جدول التركيب والتشغيل"
+
+#: .\apps\contracts\models.py:91
+msgid "free maintenance"
+msgstr "الصيانة المجانية"
+
+#: .\apps\contracts\models.py:92
+msgid "warranty"
+msgstr "الضمان"
+
+#: .\apps\contracts\models.py:94
+msgid "supply install comm period"
+msgstr "فترة التوريد والتركيب والتشغيل"
+
+#: .\apps\contracts\models.py:96
+msgid "validity period"
+msgstr "شروط سريان المدة"
+
+#: .\apps\contracts\models.py:98
+msgid "signed"
+msgstr "موقع"
+
+#: .\apps\contracts\models.py:103
+msgid ""
+"Whether the contract is signed. None=pending, True=signed, False=rejected."
+msgstr "ما إذا كان العقد موقعاً. None=قيد الانتظار، True=موقع، False=مرفوض."
+
+#: .\apps\contracts\models.py:107
+msgid "signing rejection reason"
+msgstr "سبب رفض التوقيع"
+
+#: .\apps\contracts\models.py:111 .\apps\contracts\models.py:438
+#: .\apps\payments\models.py:210 .\apps\quotes\models.py:111
+msgid "PDF file"
+msgstr "ملف PDF"
+
+#: .\apps\contracts\models.py:119
+msgid "Pre-maintenance file"
+msgstr "ملف قبل - الصيانة"
+
+#: .\apps\contracts\models.py:125
+msgid "Pre-maintenance notes"
+msgstr "ملاحظات قبل الصيانة"
+
+#: .\apps\contracts\models.py:130 .\apps\quotes\models.py:58
+msgid "city"
+msgstr "المدينة"
+
+#: .\apps\contracts\models.py:134
+msgid "City where the contract is located"
+msgstr ""
+
+#: .\apps\contracts\models.py:137
+msgid "region"
+msgstr ""
+
+#: .\apps\contracts\models.py:141
+msgid "Region where the contract is located"
+msgstr ""
+
+#: .\apps\contracts\models.py:147
+msgid "Location URL (e.g., Google Maps link)"
+msgstr ""
+
+#: .\apps\contracts\models.py:159 .\apps\quotes\models.py:128
+msgid "quotes"
+msgstr "عروض"
+
+#: .\apps\contracts\models.py:167 .\apps\contracts\models.py:196
+#: .\apps\contracts\models.py:249 .\apps\contracts\models.py:359
+#: .\apps\contracts\models.py:516 .\apps\contracts\models.py:569
+#: .\apps\contracts\models.py:626 .\apps\contracts\models.py:709
+#: .\apps\payments\models.py:66 .\apps\payments\models.py:221
+msgid "contract"
+msgstr "عقد"
+
+#: .\apps\contracts\models.py:168
+msgid "contracts"
+msgstr "عقود"
+
+#: .\apps\contracts\models.py:252
+msgid "phase"
+msgstr "مرحلة"
+
+#: .\apps\contracts\models.py:256
+msgid "started at"
+msgstr "تاريخ البدء"
+
+#: .\apps\contracts\models.py:257
+msgid "ended at"
+msgstr "تاريخ الانتهاء"
+
+#: .\apps\contracts\models.py:263
+msgid "contract phase"
+msgstr "مرحلة العقد"
+
+#: .\apps\contracts\models.py:264
+msgid "contracts phases"
+msgstr "مراحل العقود"
+
+#: .\apps\contracts\models.py:269
+msgid "This phase is already exists."
+msgstr "هذه المرحلة موجودة بالفعل"
+
+#: .\apps\contracts\models.py:288
+msgid "Free"
+msgstr "مجانية"
+
+#: .\apps\contracts\models.py:289
+msgid "Paid"
+msgstr "مدفوعة"
+
+#: .\apps\contracts\models.py:294
+msgid "maintenance contract number"
+msgstr "رقم الاشتراك"
+
+#: .\apps\contracts\models.py:298
+msgid "A maintenance contract with this number already exists"
+msgstr "يوجد اشتراك بهذا الرقم بالفعل."
+
+#: .\apps\contracts\models.py:302
+msgid "maintenance type"
+msgstr "نوع الصيانة"
+
+#: .\apps\contracts\models.py:307
+msgid "value"
+msgstr "قيمة الاشتراك"
+
+#: .\apps\contracts\models.py:309
+msgid "visit frequency months"
+msgstr ""
+
+#: .\apps\contracts\models.py:315
+msgid "Number of months between each maintenance visit (1-3)"
+msgstr ""
+
+#: .\apps\contracts\models.py:317
+msgid "start date"
+msgstr "تاريخ البدء"
+
+#: .\apps\contracts\models.py:318
+msgid "end date"
+msgstr "تاريخ الانتهاء"
+
+#: .\apps\contracts\models.py:320
+msgid "installation complete date"
+msgstr "تاريخ الانتهاء من التركيب والتشغيل"
+
+#: .\apps\contracts\models.py:323
+msgid "free maintenance period end date"
+msgstr "تاريخ انتهاء فترة الصيانة المجانية"
+
+#: .\apps\contracts\models.py:326
+msgid "is important"
+msgstr "هذا العقد مهم"
+
+#: .\apps\contracts\models.py:328
+msgid "Mark this maintenance contract as important"
+msgstr ""
+
+#: .\apps\contracts\models.py:331 .\apps\core\models.py:77
+#: .\apps\core\models.py:121 .\apps\teams\models.py:63
+msgid "is active"
+msgstr "نشط"
+
+#: .\apps\contracts\models.py:333
+msgid "Whether this maintenance contract is active"
+msgstr "هل هذا العقد منشط"
+
+#: .\apps\contracts\models.py:336
+msgid "alternative phone 1"
+msgstr "رقم الهاتف الأول البديل"
+
+#: .\apps\contracts\models.py:340
+msgid "First alternative phone number"
+msgstr ""
+
+#: .\apps\contracts\models.py:343
+msgid "alternative phone 2"
+msgstr "رقم الهاتف الثاني البديل"
+
+#: .\apps\contracts\models.py:347
+msgid "Second alternative phone number"
+msgstr "رقم الهاتف الثاني البديل"
+
+#: .\apps\contracts\models.py:350
+msgid "has warranty"
+msgstr "الضمان"
+
+#: .\apps\contracts\models.py:352
+msgid "Whether this maintenance contract has warranty"
+msgstr "هل هذا العقد يحتوي على ضمان"
+
+#: .\apps\contracts\models.py:364 .\apps\contracts\models.py:402
+#: .\apps\contracts\models.py:466 .\apps\contracts\models.py:491
+msgid "maintenance contract"
+msgstr "عقد الصيانة"
+
+#: .\apps\contracts\models.py:365
+msgid "maintenance contracts"
+msgstr "عقود الصيانة"
+
+#: .\apps\contracts\models.py:396 .\apps\contracts\models.py:436
+msgid "visit date"
+msgstr "تاريخ الزيارة"
+
+#: .\apps\contracts\models.py:397
+msgid "completion date"
+msgstr "تاريخ الإنجاز"
+
+#: .\apps\contracts\models.py:408 .\apps\contracts\models.py:460
+msgid "maintenance user"
+msgstr "فني الصيانة"
+
+#: .\apps\contracts\models.py:415 .\apps\contracts\models.py:474
+msgid "schedule visit"
+msgstr "زيارة مجدولة"
+
+#: .\apps\contracts\models.py:416
+msgid "schedule visits"
+msgstr "زيارات مجدولة"
+
+#: .\apps\contracts\models.py:423
+msgid "Regular"
+msgstr "دورية"
+
+#: .\apps\contracts\models.py:424
+msgid "Emergency"
+msgstr "طارئة"
+
+#: .\apps\contracts\models.py:428
+msgid "items"
+msgstr "العناصر"
+
+#: .\apps\contracts\models.py:430
+msgid "replaced parts"
+msgstr "الأجزاء المستبدلة"
+
+#: .\apps\contracts\models.py:432
+msgid "visit type"
+msgstr "نوع زيارة الصيانة"
+
+#: .\apps\contracts\models.py:444
+msgid "client signature"
+msgstr "توقيع العميل"
+
+#: .\apps\contracts\models.py:475
+msgid "The scheduled visit that this maintenance visit completes"
+msgstr "الزيارة المجدولة التي تكمل هذه زيارة الصيانة"
+
+#: .\apps\contracts\models.py:480
+msgid "maintenance visit"
+msgstr "زيارة صيانة"
+
+#: .\apps\contracts\models.py:481
+msgid "maintenance visits"
+msgstr "زيارات الصيانة"
+
+#: .\apps\contracts\models.py:498
+msgid "maintenance contract note"
+msgstr "ملاحظة عقد الصيانة"
+
+#: .\apps\contracts\models.py:499
+msgid "maintenance contract notes"
+msgstr "ملاحظات عقد الصيانة"
+
+#: .\apps\contracts\models.py:521 .\apps\contracts\models.py:638
+#: .\apps\contracts\models.py:724
+#, fuzzy
+#| msgid "Approved"
+msgid "is approved"
+msgstr "مقبول"
+
+#: .\apps\contracts\models.py:525 .\apps\contracts\models.py:642
+#, fuzzy
+#| msgid ""
+#| "Whether the contract is signed. None=pending, True=signed, False=rejected."
+msgid "None=pending, True=approved, False=rejected"
+msgstr "ما إذا كان العقد موقعاً. None=قيد الانتظار، True=موقع، False=مرفوض."
+
+#: .\apps\contracts\models.py:528
+#, fuzzy
+#| msgid "operation rejection reason"
+msgid "approval rejection reason"
+msgstr "سبب رفض العملية"
+
+#: .\apps\contracts\models.py:531 .\apps\contracts\models.py:739
+msgid "is executed"
+msgstr ""
+
+#: .\apps\contracts\models.py:533
+msgid "Whether this note has been executed"
+msgstr ""
+
+#: .\apps\contracts\models.py:538 .\apps\contracts\models.py:547
+msgid "contract note"
+msgstr "ملاحظة العقد"
+
+#: .\apps\contracts\models.py:539
+msgid "contracts notes"
+msgstr "ملاحظات العقود"
+
+#: .\apps\contracts\models.py:558
+msgid "contract attachment"
+msgstr "مرفق العقد"
+
+#: .\apps\contracts\models.py:559
+msgid "contracts attachments"
+msgstr "مرفقات العقود"
+
+#: .\apps\contracts\models.py:572
+#, fuzzy
+#| msgid "value"
+msgid "old value"
+msgstr "قيمة الاشتراك"
+
+#: .\apps\contracts\models.py:577
+#, fuzzy
+#| msgid "value"
+msgid "new value"
+msgstr "قيمة الاشتراك"
+
+#: .\apps\contracts\models.py:582
+msgid "total received"
+msgstr ""
+
+#: .\apps\contracts\models.py:585
+msgid "Sum of paid_amounts before reset (for refund reference)"
+msgstr ""
+
+#: .\apps\contracts\models.py:592
+#, fuzzy
+#| msgid "created by"
+msgid "changed by"
+msgstr "تمت من قبل"
+
+#: .\apps\contracts\models.py:597
+#, fuzzy
+#| msgid "contract value"
+msgid "contract value change log"
+msgstr "قيمة العقد"
+
+#: .\apps\contracts\models.py:598
+#, fuzzy
+#| msgid "contract value"
+msgid "contract value change logs"
+msgstr "قيمة العقد"
+
+#: .\apps\contracts\models.py:608
+msgid "نقل إلى المرحلة الأولى"
+msgstr ""
+
+#: .\apps\contracts\models.py:609
+msgid "نقل إلى المرحلة الثانية"
+msgstr ""
+
+#: .\apps\contracts\models.py:610
+msgid "نقل إلى المرحلة الثالثة"
+msgstr ""
+
+#: .\apps\contracts\models.py:611
+msgid "نقل إلى المرحلة الأولى + الثانية"
+msgstr ""
+
+#: .\apps\contracts\models.py:612
+msgid "نقل إلى المرحلة الثانية + الثالثة"
+msgstr ""
+
+#: .\apps\contracts\models.py:615
+msgid "نقل إلى المرحلة الأولى + الثانية + الثالثة"
+msgstr ""
+
+#: .\apps\contracts\models.py:629
+#, fuzzy
+#| msgid "transaction type"
+msgid "transition type"
+msgstr "نوع الحركة / المناقلة"
+
+#: .\apps\contracts\models.py:645 .\apps\contracts\models.py:746
+#, fuzzy
+#| msgid "ended at"
+msgid "responsed at"
+msgstr "تاريخ الانتهاء"
+
+#: .\apps\contracts\models.py:649 .\apps\contracts\models.py:750
+msgid "rejection reason"
+msgstr "سبب الرفض"
+
+#: .\apps\contracts\models.py:657 .\apps\contracts\models.py:758
+#: .\apps\inventory\models.py:404
+msgid "created by"
+msgstr "تمت من قبل"
+
+#: .\apps\contracts\models.py:665 .\apps\contracts\models.py:766
+#, fuzzy
+#| msgid "created by"
+msgid "responsed by"
+msgstr "تمت من قبل"
+
+#: .\apps\contracts\models.py:670 .\apps\contracts\models.py:685
+#: .\apps\contracts\models.py:715
+#, fuzzy
+#| msgid "stock transactions"
+msgid "stage transition request"
+msgstr "حركات"
+
+#: .\apps\contracts\models.py:671
+#, fuzzy
+#| msgid "stock transactions"
+msgid "stage transition requests"
+msgstr "حركات"
+
+#: .\apps\contracts\models.py:698
+#, fuzzy
+#| msgid "contract attachment"
+msgid "stage transition attachment"
+msgstr "مرفق العقد"
+
+#: .\apps\contracts\models.py:699
+#, fuzzy
+#| msgid "contracts attachments"
+msgid "stage transition attachments"
+msgstr "مرفقات العقود"
+
+#: .\apps\contracts\models.py:728
+#, fuzzy
+#| msgid ""
+#| "Whether the contract is signed. None=pending, True=signed, False=rejected."
+msgid "None=pending, True=approved, False=not approved"
+msgstr "ما إذا كان العقد موقعاً. None=قيد الانتظار، True=موقع، False=مرفوض."
+
+#: .\apps\contracts\models.py:731
+#, fuzzy
+#| msgid "Rejected"
+msgid "is rejected"
+msgstr "مرفوض"
+
+#: .\apps\contracts\models.py:735
+#, fuzzy
+#| msgid ""
+#| "Whether the contract is signed. None=pending, True=signed, False=rejected."
+msgid "None=pending, True=rejected, False=not rejected"
+msgstr "ما إذا كان العقد موقعاً. None=قيد الانتظار، True=موقع، False=مرفوض."
+
+#: .\apps\contracts\models.py:743
+#, fuzzy
+#| msgid ""
+#| "Whether the contract is signed. None=pending, True=signed, False=rejected."
+msgid "None=pending, True=executed, False=not executed"
+msgstr "ما إذا كان العقد موقعاً. None=قيد الانتظار، True=موقع، False=مرفوض."
+
+#: .\apps\contracts\models.py:771 .\apps\contracts\models.py:786
+#, fuzzy
+#| msgid "Manufacturing Request"
+msgid "manufacturing request"
+msgstr "طلب تصنيع"
+
+#: .\apps\contracts\models.py:772
+#, fuzzy
+#| msgid "Manufacturing Request"
+msgid "manufacturing requests"
+msgstr "طلب تصنيع"
+
+#: .\apps\contracts\models.py:799
+#, fuzzy
+#| msgid "manufacturing"
+msgid "manufacturing attachment"
+msgstr "تصنيع"
+
+#: .\apps\contracts\models.py:800
+#, fuzzy
+#| msgid "contracts attachments"
+msgid "manufacturing attachments"
+msgstr "مرفقات العقود"
+
+#: .\apps\contracts\serializers.py:155
+msgid "Schedule visit is required for regular visits"
+msgstr "الزيارة المجدولة مطلوبة للزيارات الدورية"
+
+#: .\apps\contracts\serializers.py:166
+msgid "Schedule visit not found"
+msgstr "الزيارة المجدولة غير موجودة"
+
+#: .\apps\contracts\serializers.py:174
+msgid "Schedule visit does not belong to this maintenance contract"
+msgstr "هذه الزيارة لا تنتمي لعقد الصيانة هذا."
+
+#: .\apps\contracts\serializers.py:266 .\apps\contracts\serializers.py:306
+msgid "Visit date cannot be in the past"
+msgstr "تاريخ الزيارة لا يمكن أن يكون في الماضي."
+
+#: .\apps\contracts\serializers.py:334
+msgid "Completion date must be after or equal to visit date"
+msgstr "تاريخ الانتهاء يجب أن يكون بعد أو يساوي تاريخ الزيارة"
+
+#: .\apps\contracts\serializers.py:581
+msgid "Contract must be signed before creating maintenance contract."
+msgstr "يجب أن يكون العقد موقعاً قبل إنشاء عقد الصيانة."
+
+#: .\apps\contracts\serializers.py:590
+msgid ""
+"You can create maintenance contract only when contract status is stage three "
+"or maintenance."
+msgstr ""
+"تستطيع إنشاء عقد صيانة فقط عندما يكون العقد في المرحلة الثالثة أو في حالة "
+"الصيانة."
+
+#: .\apps\contracts\serializers.py:778
+#, fuzzy
+#| msgid "Rejection reason is required when rejecting a quote."
+msgid "At least one quote is required when creating a contract."
+msgstr "سبب الرفض مطلوب عند رفض العرض."
+
+#: .\apps\contracts\serializers.py:817
+msgid "payment_strategy must be a list of payment items."
+msgstr ""
+
+#: .\apps\contracts\serializers.py:832 .\apps\contracts\serializers.py:971
+#, fuzzy
+#| msgid "Schedule visit does not belong to this maintenance contract"
+msgid "All quotes must belong to the same client as the contract."
+msgstr "هذه الزيارة لا تنتمي لعقد الصيانة هذا."
+
+#: .\apps\contracts\serializers.py:928
+msgid "Optional: Update the quotes associated with this contract."
+msgstr ""
+
+#: .\apps\contracts\serializers.py:1242
+msgid "Contract must be signed before changing status."
+msgstr "يجب أن يكون العقد موقعاً قبل تغيير الحالة."
+
+#: .\apps\contracts\serializers.py:1251
+msgid "You can't change contract status to a previous status."
+msgstr "لا يمكن تغيير حالة العقد إلى حالة سابقة."
+
+#: .\apps\contracts\serializers.py:1288
+msgid "Contract has already been signed or rejected."
+msgstr "تم توقيع العقد أو رفضه مسبقاً."
+
+#: .\apps\contracts\serializers.py:1297
+msgid "Signing rejection reason is required when rejecting."
+msgstr "سبب رفض التوقيع مطلوب عند الرفض."
+
+#: .\apps\contracts\serializers.py:1494
+msgid "اسم العميل مطلوب ويجب أن يكون حرفين على الأقل"
+msgstr ""
+
+#: .\apps\contracts\views.py:227
+msgid "Contract signed successfully."
+msgstr "تم توقيع العقد بنجاح."
+
+#: .\apps\contracts\views.py:229
+msgid "Contract signing rejected."
+msgstr "تم رفض توقيع العقد."
+
+#: .\apps\contracts\views.py:825
+#, fuzzy
+#| msgid "This phase is already exists."
+msgid "Note is already executed."
+msgstr "هذه المرحلة موجودة بالفعل"
+
+#: .\apps\contracts\views.py:836
+#, fuzzy
+#| msgid "Contract signed successfully."
+msgid "Note executed successfully."
+msgstr "تم توقيع العقد بنجاح."
+
+#: .\apps\core\constants.py:8
+msgid "Accountant"
+msgstr "محاسب"
+
+#: .\apps\core\constants.py:9
+msgid "Admin"
+msgstr "مدير"
+
+#: .\apps\core\constants.py:11
+msgid "Maintenance Manager"
+msgstr "مدير الصيانة"
+
+#: .\apps\core\constants.py:12
+msgid "Sales Coord"
+msgstr "مدير المبيعات"
+
+#: .\apps\core\constants.py:13
+msgid "Sales Rep"
+msgstr "مندوب مبيعات"
+
+#: .\apps\core\constants.py:14
+msgid "Sub-warehouse Manager"
+msgstr "مدير مستودع فرعي"
+
+#: .\apps\core\constants.py:15
+msgid "Technician"
+msgstr "عامل التركيب"
+
+#: .\apps\core\constants.py:16
+msgid "Warehouse Keeper"
+msgstr "أمين مستودع"
+
+#: .\apps\core\constants.py:17
+msgid "Factory Manager"
+msgstr "مدير المصنع"
+
+#: .\apps\core\models.py:58 .\apps\inventory\filters.py:24
+#: .\apps\inventory\filters.py:32
+msgid "created at"
+msgstr "تاريخ الإنشاء"
+
+#: .\apps\core\models.py:59
+msgid "updated at"
+msgstr "تاريخ التحديث"
+
+#: .\apps\core\models.py:86 .\apps\core\models.py:123
+msgid "deleted at"
+msgstr "تاريخ الإنشاء"
+
+#: .\apps\core\models.py:87 .\apps\core\models.py:122
+msgid "is deleted"
+msgstr "محذوف"
+
+#: .\apps\core\services\utils.py:17
+#, python-brace-format
+msgid "{model_name} not found."
+msgstr "{model_name} غير موجود."
+
+#: .\apps\core\validators.py:13
+msgid "invalid_name"
+msgstr "اسم غير صالح"
+
+#: .\apps\core\validators.py:24
+msgid "Invalid Arabic name, only Arabic letters and spaces are allowed."
+msgstr "اسم عربي خاطئ. مسموح فقط بأحرف اللغة العربية مع الفراغات بينها."
+
+#: .\apps\core\validators.py:31
+msgid "Invalid English name, only English letters and spaces are allowed."
+msgstr "اسم إنكليزي خاطئ. مسموح فقط بالأحرف الإنكليزية مع الفراغات بينها."
+
+#: .\apps\elevators\models.py:9
+msgid "elevator number"
+msgstr "رقم المصعد"
+
+#: .\apps\elevators\models.py:12
+msgid "This elevator number already exists"
+msgstr "رقم المصعد موجود بالفعل"
+
+#: .\apps\elevators\models.py:19 .\apps\quotes\models.py:142
+msgid "elevator spec"
+msgstr "مواصفات المصعد"
+
+#: .\apps\elevators\models.py:21 .\apps\quotes\models.py:143
+msgid "room spec"
+msgstr "مواصفات غرفة المصعد"
+
+#: .\apps\elevators\models.py:25
+msgid "elevator"
+msgstr "مصعد"
+
+#: .\apps\elevators\models.py:26
+msgid "elevators"
+msgstr "مصاعد"
+
+#: .\apps\inventory\filters.py:40
+#, fuzzy
+#| msgid "status"
+msgid "stock status"
+msgstr "الحالة"
+
+#: .\apps\inventory\filters.py:42
+msgid "Out of Stock (Zero)"
+msgstr ""
+
+#: .\apps\inventory\filters.py:43
+msgid "Below Minimum"
+msgstr ""
+
+#: .\apps\inventory\filters.py:44
+msgid "Above Maximum"
+msgstr ""
+
+#: .\apps\inventory\filters.py:45
+#, fuzzy
+#| msgid "Normal"
+msgid "Normal Range"
+msgstr "عادية"
+
+#: .\apps\inventory\filters.py:94 .\apps\inventory\models.py:371
+msgid "transaction type"
+msgstr "نوع الحركة / المناقلة"
+
+#: .\apps\inventory\filters.py:101 .\apps\inventory\models.py:51
+msgid "warehouse"
+msgstr "مخزن"
+
+#: .\apps\inventory\models.py:12
+msgid "main"
+msgstr "رئيسي"
+
+#: .\apps\inventory\models.py:13
+msgid "sub"
+msgstr "فرعي"
+
+#: .\apps\inventory\models.py:14
+msgid "tools"
+msgstr "أدوات"
+
+#: .\apps\inventory\models.py:22
+msgid "A warehouse with this name already exists."
+msgstr "يوجد مخزن بهذا الاسم."
+
+#: .\apps\inventory\models.py:24
+msgid "address"
+msgstr "العنوان"
+
+#: .\apps\inventory\models.py:26
+msgid "warehouse type"
+msgstr "نوع المخزن"
+
+#: .\apps\inventory\models.py:44
+msgid "manager"
+msgstr ""
+
+#: .\apps\inventory\models.py:52
+msgid "warehouses"
+msgstr "مخازن"
+
+#: .\apps\inventory\models.py:67
+msgid "warehouse product"
+msgstr "منتج المخزن"
+
+#: .\apps\inventory\models.py:68
+msgid "warehouse products"
+msgstr "منتجات المخازن"
+
+#: .\apps\inventory\models.py:75
+msgid "A warehouse product with this warehouse and product already exists."
+msgstr "يوجد نفس المنتج في هذا المستودع مسبقاً."
+
+#: .\apps\inventory\models.py:86
+msgid "A category with this field already exists."
+msgstr "يوجد صنف بهذا الاسم."
+
+#: .\apps\inventory\models.py:91
+msgid "category"
+msgstr "صنف"
+
+#: .\apps\inventory\models.py:92
+msgid "categories"
+msgstr "أصناف"
+
+#: .\apps\inventory\models.py:100
+msgid "general category"
+msgstr "صنف عام"
+
+#: .\apps\inventory\models.py:101
+msgid "combined category"
+msgstr "صنف تجميعي/مركب"
+
+#: .\apps\inventory\models.py:102
+msgid "tools category"
+msgstr "صنف أدوات/عدة"
+
+#: .\apps\inventory\models.py:111
+msgid "A product with this code already exists."
+msgstr "يوجد منتج بهذا الرمز مسبقاً."
+
+#: .\apps\inventory\models.py:114
+msgid "product type"
+msgstr "نوع/صنف المنتج"
+
+#: .\apps\inventory\models.py:118
+msgid "min quantity"
+msgstr "الحد الأدنى"
+
+#: .\apps\inventory\models.py:124
+msgid "max quantity"
+msgstr "الحد الأقصى"
+
+#: .\apps\inventory\models.py:136
+msgid "product"
+msgstr "منتج"
+
+#: .\apps\inventory\models.py:137
+msgid "products"
+msgstr "منتجات"
+
+#: .\apps\inventory\models.py:144
+msgid "A product with this name and type already exists."
+msgstr "يوجد منتج بهذا الاسم بالفعل."
+
+#: .\apps\inventory\models.py:177 .\apps\inventory\models.py:228
+msgid "quantity"
+msgstr "الكمية"
+
+#: .\apps\inventory\models.py:181
+msgid "combined product"
+msgstr "منتج تجميعي/مركب"
+
+#: .\apps\inventory\models.py:182
+msgid "combined products"
+msgstr "منتجات تجميعي/مركب"
+
+#: .\apps\inventory\models.py:189
+msgid "A combined product with this combined and component already exists."
+msgstr "يوجد منتج تجميعي يتكون من الصنف المذكور بالفعل."
+
+#: .\apps\inventory\models.py:206
+msgid "A unit with this name already exists."
+msgstr "يوجد وحدة بهذا الاسم بالفعل."
+
+#: .\apps\inventory\models.py:211
+msgid "unit"
+msgstr "وحدة"
+
+#: .\apps\inventory\models.py:212
+msgid "units"
+msgstr "وحدات"
+
+#: .\apps\inventory\models.py:236
+msgid "extra unit"
+msgstr "وحدة إضافية"
+
+#: .\apps\inventory\models.py:237
+msgid "extra units"
+msgstr "وحدات إضافية"
+
+#: .\apps\inventory\models.py:244
+msgid "An extra unit with this product and name already exists."
+msgstr "يوجد وحدة إضافية بهذا الاسم للمنتج الحالي بالفعل."
+
+#: .\apps\inventory\models.py:257 .\apps\inventory\models.py:310
+msgid "average price"
+msgstr "سعر متوسط"
+
+#: .\apps\inventory\models.py:259 .\apps\inventory\models.py:470
+msgid "eu quantity at insert"
+msgstr "قيمة الواحدة الإضافية عند الإدخال"
+
+#: .\apps\inventory\models.py:266 .\apps\inventory\models.py:384
+#, fuzzy
+#| msgid "phone number"
+msgid "invoice number"
+msgstr "رقم الهاتف"
+
+#: .\apps\inventory\models.py:298
+msgid "stock balance"
+msgstr "رصيد المخزون"
+
+#: .\apps\inventory\models.py:299
+msgid "stocks balances"
+msgstr "أرصدة المخازن"
+
+#: .\apps\inventory\models.py:305
+#, fuzzy
+#| msgid "quantity"
+msgid "borrow quantity"
+msgstr "الكمية"
+
+#: .\apps\inventory\models.py:307
+msgid "eu quantity at borrow"
+msgstr "قيمة الواحدة الإضافية عند الاستعارة"
+
+#: .\apps\inventory\models.py:350
+msgid "borrow stock"
+msgstr "رصيد الاستعارة"
+
+#: .\apps\inventory\models.py:351
+msgid "borrow stocks"
+msgstr "أرصدة الاستعارة"
+
+#: .\apps\inventory\models.py:357
+msgid "in"
+msgstr "إضافة"
+
+#: .\apps\inventory\models.py:358
+msgid "out"
+msgstr "إخراج"
+
+#: .\apps\inventory\models.py:359
+msgid "exchange"
+msgstr "صرف"
+
+#: .\apps\inventory\models.py:360
+msgid "return"
+msgstr "إرجاع"
+
+#: .\apps\inventory\models.py:361
+msgid "borrow"
+msgstr "استعارة"
+
+#: .\apps\inventory\models.py:362
+msgid "manufacturing"
+msgstr "تصنيع"
+
+#: .\apps\inventory\models.py:363
+msgid "adjustment"
+msgstr "تسوية جردية"
+
+#: .\apps\inventory\models.py:366
+msgid "positive"
+msgstr "إيجابية"
+
+#: .\apps\inventory\models.py:367
+msgid "negative"
+msgstr "سلبية"
+
+#: .\apps\inventory\models.py:374
+msgid "adjustment type"
+msgstr "نوع التسوية"
+
+#: .\apps\inventory\models.py:381
+msgid "transaction date"
+msgstr "تاريخ الإنشاء"
+
+#: .\apps\inventory\models.py:447
+#, fuzzy
+#| msgid "combined product"
+msgid "manufactured product"
+msgstr "منتج تجميعي/مركب"
+
+#: .\apps\inventory\models.py:448
+msgid "المنتج الذي تم تصنيعه في هذه الحركة (للتصنيع فقط)"
+msgstr ""
+
+#: .\apps\inventory\models.py:453
+msgid "stock transaction"
+msgstr "حركة"
+
+#: .\apps\inventory\models.py:454
+msgid "stock transactions"
+msgstr "حركات"
+
+#: .\apps\inventory\models.py:477
+#, fuzzy
+#| msgid "adjustment type"
+msgid "adjustment net difference"
+msgstr "نوع التسوية"
+
+#: .\apps\inventory\models.py:483
+msgid "الفارق الصافي للتسوية (موجب أو سالب). يُستخدم فقط في حركات التسوية."
+msgstr ""
+
+#: .\apps\inventory\models.py:507
+msgid "transaction item"
+msgstr "عنصر الحركة"
+
+#: .\apps\inventory\models.py:508
+msgid "transactions items"
+msgstr "عناصر الحركات"
+
+#: .\apps\inventory\serializers.py:99
+msgid "Branch is required for sub warehouse."
+msgstr "الفرع مطلوب من أجل المخازن الفرعية"
+
+#: .\apps\inventory\serializers.py:211
+msgid "min quantity cannot be greater than max quantity."
+msgstr "لا يمكن أن يكون الحد الأدنى أكبر من الحد الأعلى."
+
+#: .\apps\inventory\serializers.py:357 .\apps\inventory\serializers.py:404
+#: .\apps\inventory\serializers.py:420 .\apps\inventory\serializers.py:436
+#: .\apps\inventory\serializers.py:449 .\apps\inventory\serializers.py:465
+msgid "Date cannot be in the future."
+msgstr "تاريخ لا يمكن أن يكون في المستقبل."
+
+#: .\apps\inventory\serializers.py:397
+msgid "Source or target warehouse is required."
+msgstr "الخزن المصدر أو الهدف مطلوب."
+
+#: .\apps\inventory\services.py:131
+msgid "The product must be a general product."
+msgstr "يجب أن يكون المنتج منتجاً عاماً."
+
+#: .\apps\inventory\services.py:138
+msgid "The product must be a combined product."
+msgstr "يجب أن يكون المنتج منتجاً تجميعي/مركب."
+
+#: .\apps\inventory\services.py:147
+msgid "A product cannot contain itself as a component."
+msgstr "المنتج لا يمكن أن يحوي نفسه كمكون"
+
+#: .\apps\inventory\services.py:160
+msgid "This component is already added to the combined product."
+msgstr "المنتج ذو الصنف العام المكون لمنتج الصنف التجميعي الحالي موجود مسبقاً."
+
+#: .\apps\inventory\services.py:229
+msgid "combined product cannot have extra units."
+msgstr "الأنصاف التجميعية لا يمكن أن تمتلك وحدات إضافية."
+
+#: .\apps\inventory\services.py:254
+msgid "Products list cannot be empty."
+msgstr "قائمة المنتجات لا يجب أن تكون فارغة"
+
+#: .\apps\inventory\services.py:266
+msgid "Some products do not exist."
+msgstr "بعض المنتجات غير موجودة"
+
+#: .\apps\inventory\services.py:278
+#, python-brace-format
+msgid "Tools warehouse can only contain tool products. Invalid products: {}"
+msgstr "مستودع الأدوات يمكن أن يحوي فقط أدوات. المنتجات الغير صحيحة: {}"
+
+#: .\apps\inventory\services.py:292
+#, python-brace-format
+msgid ""
+"Main and sub warehouses cannot contain tool products. Invalid products: {}"
+msgstr ""
+"المستودع الرئيسي أو الفرعي لا يمكن أن يتضمنا أدوات: المنتجات الغير صحيحة: {}"
+
+#: .\apps\inventory\services.py:308
+#, python-brace-format
+msgid ""
+"Cannot add combined products with supplier. Combined products can only be "
+"added through manufacturing. Invalid products: {}"
+msgstr ""
+"لا يمكن إضافة المنتجات المركبة إلا بحركة تصنيع. المنتجات الغير صحيحة: {}"
+
+#: .\apps\inventory\services.py:323
+#, python-brace-format
+msgid ""
+"Manufacturing operation only accepts combined products. Invalid products: {}"
+msgstr "حركة التصنيع تقبل المنتجات المركبة فقط. المنتجات الغير صحيحة: {}"
+
+#: .\apps\inventory\services.py:340
+#, python-brace-format
+msgid "Product '{}' has no components defined."
+msgstr "المنتج {} لا يتضمن أي مكون."
+
+#: .\apps\inventory\services.py:364
+#, python-brace-format
+msgid "Insufficient stock for component '{}'. Required: {}, Available: {}"
+msgstr "لا توجد كمية كافية من المكون '{}'. المطلوب '{}' المتوفر '{}'."
+
+#: .\apps\inventory\services.py:385
+msgid "Some extra units do not exist."
+msgstr "بعض الوحدات الإضافية غير موجودة"
+
+#: .\apps\inventory\services.py:676
+msgid "Warehouse is required for exchange."
+msgstr "المستودع مطلوب من أجل حركة الصرف."
+
+#: .\apps\inventory\services.py:684
+msgid "Client is required for exchange."
+msgstr "العميل مطلوب من أجل حركة الصرف."
+
+#: .\apps\inventory\services.py:691
+msgid "Contract is required for exchange."
+msgstr "العقد مطلوب من أجل حركة الصرف."
+
+#: .\apps\inventory\services.py:709
+#, python-brace-format
+msgid ""
+"Cannot create exchange for contract '{}'. Contract must be in one of the "
+"following stages: Stage One, Stage Two, or Stage Three. Current status: {}"
+msgstr ""
+"لا يمكن إنشاء حركة صرف للعقد '{}'. العقد يجب أن يكون في واحدة من المراحل: "
+"الأولى أو الثانية أو الثالثة. المرحلة الحالية للعقد هي {}."
+
+#: .\apps\inventory\services.py:721
+#, python-brace-format
+msgid "Contract '{}' does not belong to client '{}'."
+msgstr "العقد '{}' لا ينتمي للعميل '{}'."
+
+#: .\apps\inventory\services.py:742
+#, python-brace-format
+msgid "Some elevators do not exist. Missing IDs: {ids}"
+msgstr "بعض المصاعد غيري موجودة. المصاعد المفقودة: {ids}"
+
+#: .\apps\inventory\services.py:762
+#, python-brace-format
+msgid "The following elevators do not belong to contract '{}': {}"
+msgstr "المصاعد التالية لا تنتمي للعقد '{}' : '{}'"
+
+#: .\apps\inventory\services.py:1121
+msgid "Items list cannot be empty."
+msgstr "لا يمكن أن تكون القائمة فارغة."
+
+#: .\apps\inventory\services.py:1156
+#, python-brace-format
+msgid "Some products do not exist. Missing IDs: {ids}"
+msgstr "بعض المنتجات غير موجودة. {ids}"
+
+#: .\apps\inventory\services.py:1171
+#, python-brace-format
+msgid "Warehouse '{warehouse_name}' must be a tools warehouse."
+msgstr "المستودع '{warehouse_name}' يجب أن يكون مستودع أدوات."
+
+#: .\apps\inventory\services.py:1176
+#, python-brace-format
+msgid "Source warehouse '{warehouse_name}' must be a tools warehouse."
+msgstr "المستودع المصدر '{warehouse_name}' يحب أن يكون مستودع أدوات"
+
+#: .\apps\inventory\services.py:1190
+msgid "Source and target warehouses cannot be the same."
+msgstr "لا يمكن أن يكون المستودع الهدف هو نفسه المستودع المصدر."
+
+#: .\apps\inventory\services.py:1241
+#, python-brace-format
+msgid ""
+"Not enough stock for product '{product_name}' in warehouse "
+"'{warehouse_name}'. Required: {required}, Available: {available}"
+msgstr ""
+"لا يوجد رصيد إضافي للمنتج '{product_name}' في المستودع '{warehouse_name}' "
+"المطلوب '{required}', المتوفر '{available}'"
+
+#: .\apps\inventory\services.py:1306
+#, python-brace-format
+msgid ""
+"Not enough borrowed stock for product '{product_name}' by technician "
+"'{technician_name}' in warehouse '{warehouse_name}'. Required: {required}, "
+"Available: {available}"
+msgstr ""
+"لا يوجد رصيد استعارة للمنتج '{product_name}' بواسطة الفني "
+"'{technician_name}' في المستودع '{warehouse_name}'. المطلوب '{required}', "
+"المتوفر '{available}'"
+
+#: .\apps\inventory\services.py:1599
+msgid "Quantity is required for all products."
+msgstr "الكمية مطلوبة لجميع المنتجات."
+
+#: .\apps\inventory\services.py:1603
+msgid "Quantity cannot be negative."
+msgstr "الكمية لا يمكن أن تكون سالبة."
+
+#: .\apps\payments\models.py:14
+msgid "غير مدفوع"
+msgstr ""
+
+#: .\apps\payments\models.py:15
+msgid "مدفوع جزئياً"
+msgstr ""
+
+#: .\apps\payments\models.py:16
+msgid "مدفوع"
+msgstr ""
+
+#: .\apps\payments\models.py:71
+msgid "e.g., 'دفعة عند التعاقد', 'دفعة عند التوريد'"
+msgstr ""
+
+#: .\apps\payments\models.py:74
+msgid "percentage"
+msgstr ""
+
+#: .\apps\payments\models.py:83
+#, fuzzy
+#| msgid "amount"
+msgid "paid amount"
+msgstr "الدفعة"
+
+#: .\apps\payments\models.py:89
+#, fuzzy
+#| msgid "amount words"
+msgid "amount in words"
+msgstr "الدفعة كتابة"
+
+#: .\apps\payments\models.py:94
+msgid "is closed"
+msgstr ""
+
+#: .\apps\payments\models.py:99
+msgid "order"
+msgstr ""
+
+#: .\apps\payments\models.py:101
+msgid "Order for payment overflow logic"
+msgstr ""
+
+#: .\apps\payments\models.py:108 .\apps\payments\models.py:235
+msgid "installment"
+msgstr ""
+
+#: .\apps\payments\models.py:109
+#, fuzzy
+#| msgid "attachments"
+msgid "installments"
+msgstr "مرفقات"
+
+#: .\apps\payments\models.py:198
+#, fuzzy
+#| msgid "contract number"
+msgid "receipt number"
+msgstr "رقم العقد"
+
+#: .\apps\payments\models.py:200
+msgid "amount"
+msgstr "الدفعة"
+
+#: .\apps\payments\models.py:201
+msgid "amount words"
+msgstr "الدفعة كتابة"
+
+#: .\apps\payments\models.py:202
+msgid "payment date"
+msgstr "تاريخ الدفعة"
+
+#: .\apps\payments\models.py:204
+msgid "payment method"
+msgstr "طريقة الدفع"
+
+#: .\apps\payments\models.py:207
+#, fuzzy
+#| msgid "second party"
+msgid "receiving party"
+msgstr "الطرف الثاني"
+
+#: .\apps\payments\models.py:236
+msgid "The installment this payment is applied to"
+msgstr ""
+
+#: .\apps\payments\models.py:243
+msgid "payment"
+msgstr "دفعة"
+
+#: .\apps\payments\models.py:244
+msgid "payments"
+msgstr "الدفعات"
+
+#: .\apps\payments\serializers.py:169
+msgid "Payment amount must be greater than zero."
+msgstr ""
+
+#: .\apps\payments\serializers.py:176
+msgid "Installment ID is required."
+msgstr ""
+
+#: .\apps\payments\serializers.py:183
+#, fuzzy
+#| msgid "{model_name} not found."
+msgid "Installment not found."
+msgstr "{model_name} غير موجود."
+
+#: .\apps\payments\serializers.py:188
+msgid "Cannot record payment on a closed installment."
+msgstr ""
+
+#: .\apps\payments\serializers.py:205
+#, python-format
+msgid ""
+"Payment amount (%(amount)s) exceeds total remaining amount (%(remaining)s) "
+"for this contract."
+msgstr ""
+
+#: .\apps\payments\services.py:82
+#, fuzzy
+#| msgid "{model_name} not found."
+msgid "Payment not found."
+msgstr "{model_name} غير موجود."
+
+#: .\apps\payments\services.py:247
+#, python-format
+msgid "Installment percentages must total 100%%. Current total: %(total)s%%"
+msgstr ""
+
+#: .\apps\payments\services.py:262
+msgid "Installment orders must be unique. Duplicate order values found."
+msgstr ""
+
+#: .\apps\purchasing\models.py:14
+msgid "A supplier with this phone number already exists."
+msgstr "يوجد مورد برقم الهاتف هذا بالفعل."
+
+#: .\apps\purchasing\models.py:20
+msgid "supplier"
+msgstr "مورد"
+
+#: .\apps\purchasing\models.py:21
+msgid "suppliers"
+msgstr "موردين"
+
+#: .\apps\quotes\models.py:54
+msgid "quote number"
+msgstr "رقم العرض"
+
+#: .\apps\quotes\models.py:57
+msgid "concerned"
+msgstr "المعني بالأمر"
+
+#: .\apps\quotes\models.py:59
+msgid "project type"
+msgstr "نوع المشروع"
+
+#: .\apps\quotes\models.py:60
+msgid "submitted by"
+msgstr "تم تقديمه بواسطة"
+
+#: .\apps\quotes\models.py:61
+msgid "valid until"
+msgstr "صالح حتى"
+
+#: .\apps\quotes\models.py:63
+#, fuzzy
+#| msgid "Price related"
+msgid "Price before tax"
+msgstr "أسباب تتعلق بالسعر"
+
+#: .\apps\quotes\models.py:68
+msgid "Price before 15% tax"
+msgstr ""
+
+#: .\apps\quotes\models.py:71
+#, fuzzy
+#| msgid "Price related"
+msgid "Price after tax"
+msgstr "أسباب تتعلق بالسعر"
+
+#: .\apps\quotes\models.py:76
+msgid "Price after adding 15% tax"
+msgstr ""
+
+#: .\apps\quotes\models.py:79
+#, fuzzy
+#| msgid "Price related"
+msgid "Price after discount"
+msgstr "أسباب تتعلق بالسعر"
+
+#: .\apps\quotes\models.py:84
+msgid "Final price after discount"
+msgstr ""
+
+#: .\apps\quotes\models.py:87
+#, fuzzy
+#| msgid "visit type"
+msgid "Discount type"
+msgstr "نوع زيارة الصيانة"
+
+#: .\apps\quotes\models.py:91
+msgid "Discount description (e.g., special discount, seasonal offer)"
+msgstr ""
+
+#: .\apps\quotes\models.py:94
+msgid "Show price before tax in PDF"
+msgstr ""
+
+#: .\apps\quotes\models.py:96
+msgid "Display price before tax (without 15%) in PDF"
+msgstr ""
+
+#: .\apps\quotes\models.py:99
+msgid "Show price after tax in PDF"
+msgstr ""
+
+#: .\apps\quotes\models.py:101
+msgid "Display price after adding 15% tax in PDF"
+msgstr ""
+
+#: .\apps\quotes\models.py:104
+msgid "Show price after discount in PDF"
+msgstr ""
+
+#: .\apps\quotes\models.py:106
+msgid "Display final price after discount in PDF"
+msgstr ""
+
+#: .\apps\quotes\models.py:108
+msgid "tax number"
+msgstr "رقم الضريبة"
+
+#: .\apps\quotes\models.py:109
+msgid "contain"
+msgstr "يشمل"
+
+#: .\apps\quotes\models.py:127 .\apps\quotes\models.py:140
+msgid "quote"
+msgstr "عرض"
+
+#: .\apps\quotes\models.py:144
+msgid "security spec"
+msgstr "مواصفات الأمن"
+
+#: .\apps\quotes\models.py:145
+msgid "work requirements"
+msgstr "متطلبات العمل"
+
+#: .\apps\quotes\models.py:147
+msgid "Civil works on owner"
+msgstr ""
+
+#: .\apps\quotes\models.py:150
+msgid ""
+"If True, civil works are owner's responsibility. If False, Jood company will "
+"handle them."
+msgstr ""
+
+#: .\apps\quotes\models.py:154
+msgid "maintainance warranty"
+msgstr "ضمان الصيانة"
+
+#: .\apps\quotes\models.py:155
+msgid "optional requirements"
+msgstr "متطلبات اختيارية"
+
+#: .\apps\quotes\models.py:157
+msgid "duration"
+msgstr "المدة"
+
+#: .\apps\quotes\models.py:161
+msgid "quote item"
+msgstr "عنصر العرض"
+
+#: .\apps\quotes\models.py:162
+msgid "quote items"
+msgstr "عناصر العرض"
+
+#: .\apps\teams\mixins.py:11
+msgid "Coordinator must be a sales coordinator."
+msgstr "منسق الفريق يجب أن يكون منسق مبيعات."
+
+#: .\apps\teams\mixins.py:17
+msgid "Coordinator must be from the same branch."
+msgstr "منسق الفريق يجب أن يكون من نفس الفرع."
+
+#: .\apps\teams\models.py:45
+msgid "A team with this name already exists."
+msgstr "يوجد فريق بهذا الاسم بالفعل."
+
+#: .\apps\teams\models.py:57
+msgid "coordinator"
+msgstr "منسق"
+
+#: .\apps\teams\models.py:59
+msgid "No coordinator is permitted to manage more than one team."
+msgstr "لا يجوز لأي منسق إدارة أكثر من فريق واحد."
+
+#: .\apps\teams\models.py:65
+msgid "Designates whether this team is active."
+msgstr "يحدد ما إذا كان هذا الفريق نشط أم لا."
+
+#: .\apps\teams\models.py:72 .\apps\teams\models.py:85
+msgid "team"
+msgstr "فريق"
+
+#: .\apps\teams\models.py:73
+msgid "teams"
+msgstr "فرق"
+
+#: .\apps\teams\models.py:94
+msgid "No sales rep is permitted to be assigned to more than one team."
+msgstr "لا يجوز تعيين مندوب المبيعات في أكثر من فريق واحد."
+
+#: .\apps\teams\models.py:101
+msgid "team member"
+msgstr "عضو الفريق"
+
+#: .\apps\teams\models.py:102
+msgid "team members"
+msgstr "أعضاء الفريق"
+
+#: .\apps\teams\serializers.py:54
+msgid "One or more sales reps do not exist or are inactive."
+msgstr "واحد أو أكثر من مندوبي المبيعات غير موجودين أو غير نشطين."
+
+#: .\apps\teams\views.py:81
+msgid "Team members added successfully."
+msgstr "تم إضافة أعضاء الفريق بنجاح."
+
+#~ msgid "Operation"
+#~ msgstr "بانتظار التعميد"
+
+#~ msgid "note on operation"
+#~ msgstr "ملاحظات على التشغيل"
+
+#~ msgid "operation rejection reason"
+#~ msgstr "سبب رفض العملية"
+
+#, fuzzy
+#~| msgid "product type"
+#~ msgid "note type"
+#~ msgstr "نوع/صنف المنتج"
+
+#~ msgid "Invalid percentage format. Must be between 0% and 100%"
+#~ msgstr "صيغة النسبة المئوية خاطئة. القيمة يجب أن تكون بين 0% و 100%"
+
+#~ msgid "Only pending contract can be requested for operation."
+#~ msgstr "فقط العقود بحالة انتظار المراجعة يمكن طلب تعميدها."
+
+#~ msgid "Contract must be signed before requesting operation."
+#~ msgstr "يجب أن يكون العقد موقعاً قبل طلب التعميد."
+
+#~ msgid "Only operation contract can be accepted or rejected."
+#~ msgstr "فقط العرض بحالة بانتظار التعميد يمكن قبولها أو رفضها."
+
+#~ msgid "Contract must be signed before accepting operation."
+#~ msgstr "يجب أن يكون العقد موقعاً قبل قبول التعميد."
+
+#~ msgid "Operation rejection reason is required when rejecting."
+#~ msgstr "سبب رفض العملية مطلوب عند الرفض."
+
+#~ msgid "Approved"
+#~ msgstr "مقبول"
+
+#~ msgid "Product related"
+#~ msgstr "أسباب تتعلق بالمنتج"
+
+#~ msgid "Duration related"
+#~ msgstr "أسباب تتعلق بالمدة"
+
+#~ msgid "Client related"
+#~ msgstr "أسباب تتعلق بالعميل"
+
+#~ msgid "Competition related"
+#~ msgstr "أسباب تتعلق بالمنافسة"
+
+#~ msgid "Communication related"
+#~ msgstr "أسباب تتعلق بالتواصل مع العميل"
+
+#~ msgid "Financial reasons"
+#~ msgstr "أسباب مالية"
+
+#~ msgid "total"
+#~ msgstr "الإجمالي"
+
+#, fuzzy
+#~| msgid "Pre-maintenance notes"
+#~ msgid "Price notes"
+#~ msgstr "ملاحظات قبل الصيانة"
+
+#~ msgid "rejection note"
+#~ msgstr "ملاحظة الرفض"
+
+#~ msgid "Only pending quote can be changed."
+#~ msgstr "يجب أن يكون العرض قيد المعالجة لكي يتم تعديله."
+
+#~ msgid "Rejection note is required when selecting 'Other' as reason."
+#~ msgstr "ملاحظة الرفض مطلوبة عند اختيار 'غير ذلك' كسبب."
+
+#~ msgid "elevator price"
+#~ msgstr "سعر المصعد"
+
+#~ msgid "A contract with this number already exists"
+#~ msgstr "يوجد عقد بهذا الرقم بالفعل."
+
+#~ msgid "List of phone numbers to send WhatsApp notification (E.164 format)"
+#~ msgstr "قائمة أرقام الهاتف للإشعارات (تنسيق E.164)"
+
+#~ msgid "Phone numbers list cannot be empty"
+#~ msgstr "لا يمكن أن تكون القائمة فارغة."
+
+#, python-brace-format
+#~ msgid ""
+#~ "This schedule visit was already completed on "
+#~ "{schedule_visit.completion_date}"
+#~ msgstr "تم إنجاز هذه الزيارة بالفعل في {schedule_visit.completion_date}"
+
+#~ msgid "Invalid phone numbers: {', '.join(invalid_phones)}. "
+#~ msgstr "الهاتف غير صحيح: {', '.join(invalid_phones)}. "
+
+#, python-brace-format
+#~ msgid ""
+#~ "Visit date cannot be after contract end date "
+#~ "({maintenance_contract.end_date})"
+#~ msgstr ""
+#~ "تاريخ الزيارة لا يمكن أن يكون بعد تاريخ انتهاء العقد "
+#~ "({maintenance_contract.end_date})"
+
+#, fuzzy, python-brace-format
+#~| msgid "Product with ID {product_id} does not exist."
+#~ msgid "Product with ID {product_id} does not exist."
+#~ msgstr "هذا المنتج غير موجود."
+
+#~ msgid "no of visits per year"
+#~ msgstr "عدد الزيارات سنوياً"
+
+#~ msgid "This product is not combined."
+#~ msgstr "هذا المنتج غير تجميعي/مركب."
+
+#~ msgid "is main"
+#~ msgstr "هل هو رئيسي"
+
+#~ msgid "currency"
+#~ msgstr "العملة"
+
+#~ msgid "destination"
+#~ msgstr "الوجهة المستلمة"
+
+#~ msgid "Operation Rejected"
+#~ msgstr "التعميد مرفوض"

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* Enhanced reset for better compatibility */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', 'Tajawal', 'Cairo', Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg, #f8fafd 0%, #e3f2fd 50%, #bbdefb 100%);
+    direction: rtl;
+    text-align: right;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td {
+    padding: 0;
+    vertical-align: top;
+}
+
+.email-container {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 
+        0 20px 60px rgba(33, 150, 243, 0.15),
+        0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+    background: linear-gradient(135deg, #0A5AAE 0%, #1E88E5 100%);
+    padding: 30px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 24px;
+    margin: 0;
+    font-weight: 600;
+}
+
+.content {
+    padding: 40px 30px;
+}
+
+p {
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.client-info {
+    background: #f5f9ff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+    border-right: 4px solid #1E88E5;
+}
+
+.info-row {
+    display: flex;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #0A5AAE;
+    min-width: 120px;
+}
+
+.info-value {
+    color: #333333;
+    flex: 1;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #f8fafd;
+    color: #666666;
+    font-size: 14px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.alert-note {
+    background: #fff3e0;
+    border-right: 4px solid #ff9800;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    color: #e65100;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+    <table role="presentation" class="email-container">
+        <tr>
+            <td class="header">
+                <h1>إشعار عرض بيانات العميل</h1>
+            </td>
+        </tr>
+        <tr>
+            <td class="content">
+                <p>مرحباً {{ client_owner.full_name|default:'عزيزي/عزيزتي' }}،</p>
+                
+                <p>نود إعلامك أنه تم عرض بيانات أحد عملائك من قبل:</p>
+                
+                <div class="client-info">
+                    <div class="info-row">
+                        <span class="info-label">اسم العارض:</span>
+                        <span class="info-value">{{ viewer.full_name|default:viewer.email }}</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">اسم العميل:</span>
+                        <span class="info-value">{{ client_name }}</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">رقم الجوال:</span>
+                        <span class="info-value">{{ client_phone }}</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">وقت العرض:</span>
+                        <span class="info-value">{{ viewed_at }}</span>
+                    </div>
+                </div>
+
+                <div class="alert-note">
+                    <strong>ملاحظة:</strong> إذا كنت تعتقد أن هذا العرض غير مصرح به، يرجى التواصل مع مدير النظام.
+                </div>
+
+                <p>مع خالص التقدير،<br>فريق جود</p>
+            </td>
+        </tr>
+        <tr>
+            <td class="footer">
+                <p>© {% now "Y" %} Jood CRM. جميع الحقوق محفوظة</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

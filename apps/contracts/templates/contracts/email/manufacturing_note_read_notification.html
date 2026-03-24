@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', 'Tajawal', 'Cairo', Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg, #f8fafd 0%, #e3f2fd 50%, #bbdefb 100%);
+    direction: rtl;
+    text-align: right;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td {
+    padding: 0;
+    vertical-align: top;
+}
+
+img {
+    border: 0;
+    line-height: 100%;
+    text-decoration: none;
+    max-width: 100%;
+    height: auto;
+}
+
+.email-container {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow:
+        0 20px 60px rgba(33, 150, 243, 0.15),
+        0 8px 25px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+.header {
+    background: linear-gradient(135deg, #0A5AAE 0%, #1E88E5 100%);
+    padding: 50px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        radial-gradient(circle at 20% 80%, rgba(30, 136, 229, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+}
+
+.logo-section {
+    position: relative;
+    z-index: 10;
+    margin-bottom: 30px;
+}
+
+.logo-container {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(20px);
+    border-radius: 28px;
+    padding: 32px;
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+        0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    width: 200px;
+    height: 70px;
+    object-fit: contain;
+    filter: brightness(1.2) drop-shadow(0 4px 12px rgba(0, 0, 0, 0.2));
+}
+
+.header-title {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 600;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 10;
+}
+
+.main-content {
+    padding: 60px 50px;
+    background: linear-gradient(135deg, rgba(30, 136, 229, 0.02) 0%, transparent 50%), #ffffff;
+}
+
+.greeting {
+    font-size: 28px;
+    background: linear-gradient(135deg, #0A5AAE 0%, #1E88E5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 25px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.description {
+    font-size: 20px;
+    color: #424242;
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contract-details {
+    background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 40px 0;
+    box-shadow: 0 8px 25px rgba(30, 136, 229, 0.15);
+}
+
+.contract-details h3 {
+    color: #0A5AAE;
+    font-size: 22px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(10, 90, 174, 0.1);
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #0A5AAE;
+}
+
+.detail-value {
+    color: #424242;
+    font-weight: 500;
+}
+
+.info-icon {
+    text-align: center;
+    font-size: 80px;
+    margin: 30px 0;
+}
+
+.footer {
+    background: linear-gradient(135deg, #37474f 0%, #263238 100%);
+    padding: 40px;
+    text-align: center;
+}
+
+.footer-content {
+    color: #ffffff;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.footer-content p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+@media only screen and (max-width: 700px) {
+    .main-content {
+        padding: 40px 25px !important;
+    }
+
+    .contract-details {
+        padding: 25px 20px !important;
+    }
+
+    .detail-row {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+</style>
+</head>
+<body>
+<table role="presentation" class="email-container">
+    <tr>
+        <td class="header">
+            <div class="logo-section">
+                <div class="logo-container">
+                    {% if logo_base64 %}
+                        <img src="{{ logo_base64 }}" alt="مصاعد جود - Jood Elevators" class="logo">
+                    {% else %}
+                        <div style="color: white; font-size: 28px; font-weight: bold;">مصاعد جود</div>
+                    {% endif %}
+                </div>
+            </div>
+            <h1 class="header-title">✓ تمت قراءة طلب التصنيع</h1>
+        </td>
+    </tr>
+    <tr>
+        <td class="main-content">
+            <div class="info-icon">📬</div>
+
+            <div class="greeting">عزيزي <strong>{{ recipient_name }}</strong></div>
+
+            <p class="description">
+                نود إعلامك بأنه تمت قراءة طلب التصنيع الخاص بالعقد التالي:
+            </p>
+
+            <div class="contract-details">
+                <h3>📋 تفاصيل العقد والطلب</h3>
+                <div class="detail-row">
+                    <span class="detail-label">رقم العقد:</span>
+                    <span class="detail-value">{{ contract_number }}</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">اسم العميل:</span>
+                    <span class="detail-value">{{ client_name }}</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">مندوب المبيعات:</span>
+                    <span class="detail-value">{{ sales_rep_name }}</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">تاريخ القراءة:</span>
+                    <span class="detail-value">{{ read_date }}</span>
+                </div>
+            </div>
+
+            <p class="description">
+                يتم حالياً العمل على تجهيز الطلب. سيتم إعلامكم بأي تحديثات. ✅
+            </p>
+        </td>
+    </tr>
+    <tr>
+        <td class="footer">
+            <div class="footer-content">
+                <p>&copy; {{ current_year }} شركة جود للمصاعد. جميع الحقوق محفوظة.</p>
+                <p>هذا البريد الإلكتروني مُرسل تلقائياً، يُرجى عدم الرد عليه مباشرة.</p>
+            </div>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
